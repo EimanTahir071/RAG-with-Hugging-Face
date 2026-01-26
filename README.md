@@ -1,1 +1,1 @@
-# RAG-with-Hugging-Face
+# RAG with Hugging Face
